@@ -2,9 +2,10 @@
 
 Client pack for the Fellas SMP server (Minecraft 1.20.1, Forge).
 Based on Soulrend v8.5.2, plus extra gun mods.
+https://www.curseforge.com/minecraft/modpacks/soulrend
 
-## Install (Prism Launcher)
-1. Download the zip from the latest Release.
+## Optimal Install (Prism Launcher), but if you already have a Minecraft launcher, use that. If you are using the default Minecraft Launcher, please download Prism; it will be better, trust me
+1. Download the ZIP from the latest Release.
 2. In Prism: Add Instance -> Import from zip.
 3. In the instance's Java settings, give it about 8 GB of RAM.
 4. Ask for the server address in our Discord.
